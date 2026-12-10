@@ -2,11 +2,15 @@
 
 **Test your skills as a Rust backend engineer without the help of AI, and become a senior Rust engineer.**
 
-## 🌐 Dokumentasi / Documentation
+## 🌐 Documentation List
 
-Pilih bahasa untuk membaca dokumentasi lengkap:
+Pick your documentation languages:
 
-| Bahasa / Language | Folder Dokumentasi | Keterangan |
+| Language | Docs | Information |
 | :--- | :--- | :--- |
 | 🇮🇩 **Indonesia** | [Open Docs](./indonesia) | Panduan lengkap berbahasa Indonesia |
 | 🇬🇧 **English** | [Open Docs](./english) | Complete documentation in English |
+
+
+## Contributor
+If you interested to this challenge documentation to fix docs, add language, or suggestion, I am very open to you contributing and learning together.
