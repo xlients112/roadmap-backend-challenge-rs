@@ -31,7 +31,7 @@ Select your preferred language and difficulty level to begin:
 
 | Level | Durasi | Fokus Inti | Dokumentasi |
 | :--- | :--- | :--- | :--- |
-| **01. Newbie** | 16 Hari | Rust Fundamental, CLI, REST API, SQLx, & Basic Auth | [Buka Dokumentasi](./indonesia/newbie/README.md) |
+| **01. Newbie** | 16 Hari | Fundamental Rust, CLI, REST API, SQLx, & Basic Auth | [Buka Dokumentasi](./indonesia/newbie/README.md) |
 | **02. Intermediate** | 20 Hari | System Design, Transaksi ACID, Redis, Workers, & Gateway | [Buka Dokumentasi](./indonesia/intermediate/README.md) |
 | **03. Expert** | 24 Hari | System Produksi, Zero-Copy, Cache Terdistribusi, & Proxy | [Buka Dokumentasi](./indonesia/expert/README.md) |
 
